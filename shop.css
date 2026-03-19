@@ -1,0 +1,421 @@
+body {
+  font-family: Circular, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+             'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  transition: all 0.3s;
+}
+
+.banner {
+  background-color: black;
+  width: 100%;
+  height: 25%;
+  display: flex;
+  justify-content: center;
+}
+
+
+.nav {
+  background-color: rgb(237, 253, 255);
+  width: 100%;
+  height: 7%;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.5fr;
+  align-items: center;
+  position: relative;
+}
+
+.search-bar {
+  outline: none;
+  width: 100%;
+  height: 40%;
+  border-radius: 20px;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+}
+
+.search-bar:hover {
+  box-shadow: 0 0 0 1px rgb(49, 49, 49);
+}
+
+.search-bar:focus {
+  box-shadow: 0 0 0 2px black;
+}
+
+.search-bar::placeholder {
+  font-size: 15px;
+  color: black;
+  font-width: bold;
+}
+
+.search-container {
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  width: 7%;
+  top: 50%;
+  transform: translateY(-50%);
+  right: -5%;
+  cursor: pointer;
+  display: none;
+}
+
+.logo {
+  width: 4%;
+  position: absolute;
+  top: 50%;
+  left: 2%;
+  transform: translateY(-50%);
+}
+
+.name {
+  position: absolute;
+  font-weight: bolder;
+  font-size: 25px;
+  left: 6%;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 5px;
+}
+
+.btn {
+  margin: 1px;
+  outline: none;
+  border: none;
+  color: white;
+  background-color: white;
+  color: black;
+  padding: 15px 10px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn:hover {
+  background-color: black;
+  color: whitesmoke;
+}
+
+.right {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 10%;
+}
+
+.cart {
+  width: 1.5%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 32%;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.cart:hover {
+  background-color: white;
+}
+
+.avatar {
+  position: absolute;
+  right: 2%;
+  width: 2%;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.a-name {
+  font-weight: bold;
+  color: black;
+  position: absolute;
+  right: 4.5%;
+  top: 15%;
+  transform: translateY(-50%);
+}
+
+.products {
+  background-color: rgb(224, 224, 224);
+  width: 100%;
+  height: 45%;
+}
+
+.products-layout {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.products-layout div {
+  margin: 5px;
+}
+
+.product-card {
+  background-color: #f9f9f9; 
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+.product-image {
+  flex: 1; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.shoe {
+  width: 68%;
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.product-info {
+  text-align: center;
+}
+
+.product-title {
+  font-size: 16px;
+  margin: 5px 0;
+  color: #333;
+}
+
+.product-price {
+  font-weight: bold;
+  font-size: 18px;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.buy-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.buy-btn:hover {
+  background-color: #333;
+}
+
+.open {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.indicator {
+  width: 20%;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 15px;
+}
+
+.open:hover .indicator {
+  background-color: #f9f9f9;
+}
+
+
+.open:hover .note {
+  opacity: 1;
+  transition-delay: 0.2s;
+}
+
+.open:active .indicator {
+  filter: brightness(90%);
+  scale: 0.9;
+}
+
+.note {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: grey;
+  font-size: 16px;
+  bottom: 25%;
+  font-weight: bold;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    padding: 50px 0 20px 0;
+    width: 100%;
+    flex-shrink: 0; 
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.footer-section {
+    width: 30%;
+}
+
+.footer-logo {
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.footer-section h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    color: #f5f5f5;
+    text-transform: uppercase;
+}
+
+.footer-section p {
+    font-size: 14px;
+    color: #8d8d8d;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #8d8d8d;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: white;
+    padding-left: 5px;
+}
+
+.shop {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: fixed;
+  flex-direction: column;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+@media (max-width: 768px) {
+  .nav {
+    height: auto; 
+    grid-template-columns: 1fr;
+    padding: 10px 0;
+  }
+
+  .logo, .name, .cart, .avatar, .a-name {
+    position: static;
+    transform: none;
+    margin: 5px auto;
+    text-align: center;
+  }
+
+  .right {
+    padding: 0;
+    justify-content: center;
+  }
+
+  .grid-layout {
+    grid-template-columns: repeat(3, 1fr); 
+  }
+
+  .search-bar {
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  .banner {
+    height: 150px;
+  }
+
+  .products {
+    height: auto; 
+  }
+
+  .products-layout {
+    grid-template-columns: 1fr 1fr; 
+    padding: 10px;
+  }
+
+  .shoe {
+    width: 80%; 
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.active {
+  background-color: black;
+  color: whitesmoke;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes fadeOut {
+  from {opacity: 1;}
+  to {opacity: 0;}
+}
